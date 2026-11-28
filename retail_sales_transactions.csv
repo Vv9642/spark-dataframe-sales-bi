@@ -1,0 +1,121 @@
+Transaction_ID,Product_Name,Category,Store_Location,Quantity_Sold,Unit_Price,Transaction_Date
+TXN0001,27-inch 4K IPS Monitor,Electronics,Delhi,5,24999.00,2025-09-20
+TXN0002,Solid Wood Study Desk,Furniture,Bengaluru,2,14500.00,2025-11-04
+TXN0003,Ergonomic Mesh Office Chair,Furniture,Chennai,4,11200.00,2025-10-21
+TXN0004,Robotic Vacuum Cleaner,Home Appliances,Pune,4,18499.00,2025-10-28
+TXN0005,Front-Load Washing Machine,Home Appliances,Mumbai,1,28900.00,2025-11-11
+TXN0006,27-inch 4K IPS Monitor,Electronics,Bengaluru,3,24999.00,2025-02-20
+TXN0007,Front-Load Washing Machine,Home Appliances,Bengaluru,4,28900.00,2025-06-10
+TXN0008,Smart Fitness Watch,Electronics,Hyderabad,3,4999.00,2025-06-28
+TXN0009,Winter Puffer Jacket,Apparel,Delhi,4,4599.00,2025-09-20
+TXN0010,Solid Wood Study Desk,Furniture,Bengaluru,3,14500.00,2025-02-15
+TXN0011,Robotic Vacuum Cleaner,Home Appliances,Chennai,3,18499.00,2025-05-28
+TXN0012,Front-Load Washing Machine,Home Appliances,Mumbai,5,28900.00,2025-06-08
+TXN0013,Wireless Noise-Cancelling Headphones,Electronics,Pune,3,6499.00,2025-07-06
+TXN0014,Front-Load Washing Machine,Home Appliances,Hyderabad,1,28900.00,2025-07-24
+TXN0015,Winter Puffer Jacket,Apparel,Chennai,5,4599.00,2025-09-13
+TXN0016,Running Shoes Pro,Apparel,Bengaluru,4,3299.00,2025-09-17
+TXN0017,Cotton Formal Shirt,Apparel,Chennai,4,1499.00,2025-07-23
+TXN0018,Winter Puffer Jacket,Apparel,Chennai,3,4599.00,2025-08-04
+TXN0019,Ergonomic Mesh Office Chair,Furniture,Hyderabad,5,11200.00,2025-09-23
+TXN0020,Cotton Formal Shirt,Apparel,Bengaluru,5,1499.00,2025-04-25
+TXN0021,Cotton Formal Shirt,Apparel,Mumbai,1,1499.00,2025-09-25
+TXN0022,Winter Puffer Jacket,Apparel,Pune,1,4599.00,2025-11-15
+TXN0023,Air Fryer 5L Digital,Home Appliances,Hyderabad,2,5899.00,2025-09-04
+TXN0024,Winter Puffer Jacket,Apparel,Mumbai,1,4599.00,2025-11-17
+TXN0025,3-Tier Bookshelf Organizer,Furniture,Hyderabad,4,4200.00,2025-10-07
+TXN0026,USB-C Docking Station,Electronics,Chennai,4,2799.00,2025-06-07
+TXN0027,Robotic Vacuum Cleaner,Home Appliances,Pune,5,18499.00,2025-09-03
+TXN0028,Cotton Formal Shirt,Apparel,Hyderabad,4,1499.00,2025-04-14
+TXN0029,USB-C Docking Station,Electronics,Delhi,1,2799.00,2025-01-17
+TXN0030,Mechanical Gaming Keyboard,Electronics,Pune,5,3499.00,2025-08-23
+TXN0031,Cotton Formal Shirt,Apparel,Chennai,4,1499.00,2025-07-04
+TXN0032,Winter Puffer Jacket,Apparel,Mumbai,3,4599.00,2025-09-06
+TXN0033,Front-Load Washing Machine,Home Appliances,Chennai,4,28900.00,2025-08-11
+TXN0034,Robotic Vacuum Cleaner,Home Appliances,Pune,1,18499.00,2025-05-29
+TXN0035,1.5 Ton Inverter Split AC,Home Appliances,Hyderabad,1,36500.00,2025-08-13
+TXN0036,3-Tier Bookshelf Organizer,Furniture,Pune,5,4200.00,2025-05-13
+TXN0037,Front-Load Washing Machine,Home Appliances,Mumbai,4,28900.00,2025-09-03
+TXN0038,27-inch 4K IPS Monitor,Electronics,Pune,3,24999.00,2025-09-13
+TXN0039,1.5 Ton Inverter Split AC,Home Appliances,Bengaluru,2,36500.00,2025-07-30
+TXN0040,Mechanical Gaming Keyboard,Electronics,Hyderabad,1,3499.00,2025-02-17
+TXN0041,Wireless Noise-Cancelling Headphones,Electronics,Hyderabad,5,6499.00,2025-10-07
+TXN0042,Winter Puffer Jacket,Apparel,Bengaluru,5,4599.00,2025-04-12
+TXN0043,Smart Fitness Watch,Electronics,Bengaluru,5,4999.00,2025-01-23
+TXN0044,Cotton Formal Shirt,Apparel,Chennai,3,1499.00,2025-11-22
+TXN0045,1.5 Ton Inverter Split AC,Home Appliances,Mumbai,1,36500.00,2025-06-10
+TXN0046,Solid Wood Study Desk,Furniture,Chennai,5,14500.00,2025-09-09
+TXN0047,3-Tier Bookshelf Organizer,Furniture,Pune,2,4200.00,2025-10-07
+TXN0048,Smart Fitness Watch,Electronics,Hyderabad,5,4999.00,2025-03-09
+TXN0049,Ergonomic Mesh Office Chair,Furniture,Pune,5,11200.00,2025-05-29
+TXN0050,27-inch 4K IPS Monitor,Electronics,Hyderabad,2,24999.00,2025-03-11
+TXN0051,Cotton Formal Shirt,Apparel,Chennai,3,1499.00,2025-09-17
+TXN0052,Air Fryer 5L Digital,Home Appliances,Hyderabad,2,5899.00,2025-09-24
+TXN0053,Cotton Formal Shirt,Apparel,Mumbai,4,1499.00,2025-01-08
+TXN0054,27-inch 4K IPS Monitor,Electronics,Hyderabad,1,24999.00,2025-01-27
+TXN0055,Running Shoes Pro,Apparel,Delhi,3,3299.00,2025-01-14
+TXN0056,Wireless Noise-Cancelling Headphones,Electronics,Chennai,4,6499.00,2025-06-17
+TXN0057,Solid Wood Study Desk,Furniture,Delhi,4,14500.00,2025-06-16
+TXN0058,Winter Puffer Jacket,Apparel,Bengaluru,4,4599.00,2025-08-27
+TXN0059,Ergonomic Mesh Office Chair,Furniture,Chennai,2,11200.00,2025-03-20
+TXN0060,Ergonomic Mesh Office Chair,Furniture,Chennai,2,11200.00,2025-08-11
+TXN0061,Ergonomic Mesh Office Chair,Furniture,Delhi,4,11200.00,2025-11-03
+TXN0062,Smart Fitness Watch,Electronics,Pune,1,4999.00,2025-10-08
+TXN0063,Air Fryer 5L Digital,Home Appliances,Bengaluru,2,5899.00,2025-03-30
+TXN0064,Wireless Noise-Cancelling Headphones,Electronics,Pune,5,6499.00,2025-01-25
+TXN0065,Front-Load Washing Machine,Home Appliances,Pune,2,28900.00,2025-09-05
+TXN0066,3-Tier Bookshelf Organizer,Furniture,Pune,1,4200.00,2025-03-08
+TXN0067,Solid Wood Study Desk,Furniture,Chennai,2,14500.00,2025-09-22
+TXN0068,Winter Puffer Jacket,Apparel,Mumbai,2,4599.00,2025-04-06
+TXN0069,Air Fryer 5L Digital,Home Appliances,Delhi,4,5899.00,2025-09-30
+TXN0070,Air Fryer 5L Digital,Home Appliances,Bengaluru,4,5899.00,2025-06-06
+TXN0071,Mechanical Gaming Keyboard,Electronics,Delhi,2,3499.00,2025-05-15
+TXN0072,Front-Load Washing Machine,Home Appliances,Hyderabad,4,28900.00,2025-05-28
+TXN0073,Front-Load Washing Machine,Home Appliances,Mumbai,3,28900.00,2025-09-23
+TXN0074,Front-Load Washing Machine,Home Appliances,Hyderabad,1,28900.00,2025-09-27
+TXN0075,Cotton Formal Shirt,Apparel,Chennai,3,1499.00,2025-02-18
+TXN0076,Running Shoes Pro,Apparel,Mumbai,2,3299.00,2025-01-03
+TXN0077,27-inch 4K IPS Monitor,Electronics,Hyderabad,3,24999.00,2025-07-28
+TXN0078,Robotic Vacuum Cleaner,Home Appliances,Pune,2,18499.00,2025-01-14
+TXN0079,1.5 Ton Inverter Split AC,Home Appliances,Mumbai,3,36500.00,2025-10-15
+TXN0080,Solid Wood Study Desk,Furniture,Chennai,5,14500.00,2025-04-21
+TXN0081,27-inch 4K IPS Monitor,Electronics,Chennai,3,24999.00,2025-10-12
+TXN0082,Cotton Formal Shirt,Apparel,Chennai,2,1499.00,2025-10-19
+TXN0083,USB-C Docking Station,Electronics,Chennai,3,2799.00,2025-10-12
+TXN0084,Mechanical Gaming Keyboard,Electronics,Bengaluru,3,3499.00,2025-02-19
+TXN0085,Air Fryer 5L Digital,Home Appliances,Mumbai,1,5899.00,2025-01-31
+TXN0086,Cotton Formal Shirt,Apparel,Delhi,2,1499.00,2025-11-27
+TXN0087,Solid Wood Study Desk,Furniture,Bengaluru,5,14500.00,2025-06-10
+TXN0088,USB-C Docking Station,Electronics,Chennai,1,2799.00,2025-05-30
+TXN0089,Winter Puffer Jacket,Apparel,Delhi,2,4599.00,2025-05-14
+TXN0090,USB-C Docking Station,Electronics,Bengaluru,1,2799.00,2025-07-30
+TXN0091,Running Shoes Pro,Apparel,Delhi,4,3299.00,2025-01-08
+TXN0092,Wireless Noise-Cancelling Headphones,Electronics,Bengaluru,2,6499.00,2025-01-12
+TXN0093,USB-C Docking Station,Electronics,Bengaluru,1,2799.00,2025-10-15
+TXN0094,Ergonomic Mesh Office Chair,Furniture,Delhi,3,11200.00,2025-08-22
+TXN0095,Ergonomic Mesh Office Chair,Furniture,Pune,5,11200.00,2025-01-20
+TXN0096,Winter Puffer Jacket,Apparel,Hyderabad,3,4599.00,2025-11-08
+TXN0097,Smart Fitness Watch,Electronics,Chennai,4,4999.00,2025-08-07
+TXN0098,Solid Wood Study Desk,Furniture,Bengaluru,3,14500.00,2025-09-14
+TXN0099,Solid Wood Study Desk,Furniture,Delhi,4,14500.00,2025-05-30
+TXN0100,Running Shoes Pro,Apparel,Delhi,1,3299.00,2025-08-12
+TXN0101,Winter Puffer Jacket,Apparel,Bengaluru,3,4599.00,2025-06-19
+TXN0102,USB-C Docking Station,Electronics,Pune,1,2799.00,2025-06-02
+TXN0103,Cotton Formal Shirt,Apparel,Hyderabad,3,1499.00,2025-10-27
+TXN0104,Winter Puffer Jacket,Apparel,Bengaluru,5,4599.00,2025-06-25
+TXN0105,Smart Fitness Watch,Electronics,Chennai,1,4999.00,2025-02-27
+TXN0106,Mechanical Gaming Keyboard,Electronics,Chennai,1,3499.00,2025-03-02
+TXN0107,Wireless Noise-Cancelling Headphones,Electronics,Mumbai,5,6499.00,2025-07-01
+TXN0108,Ergonomic Mesh Office Chair,Furniture,Pune,3,11200.00,2025-01-15
+TXN0109,Air Fryer 5L Digital,Home Appliances,Chennai,2,5899.00,2025-07-02
+TXN0110,Air Fryer 5L Digital,Home Appliances,Hyderabad,4,5899.00,2025-05-03
+TXN0111,Cotton Formal Shirt,Apparel,Hyderabad,2,1499.00,2025-03-06
+TXN0112,Mechanical Gaming Keyboard,Electronics,Chennai,1,3499.00,2025-10-05
+TXN0113,Solid Wood Study Desk,Furniture,Chennai,4,14500.00,2025-05-11
+TXN0114,Cotton Formal Shirt,Apparel,Mumbai,2,1499.00,2025-01-12
+TXN0115,Wireless Noise-Cancelling Headphones,Electronics,Delhi,5,6499.00,2025-09-03
+TXN0116,,Electronics,Mumbai,2,3499.00,2025-07-14
+TXN0117,Smart Fitness Watch,Electronics,,1,4999.00,2025-08-03
+TXN0118,Air Fryer 5L Digital,Home Appliances,Delhi,-2,5899.00,2025-09-19
+TXN0119,Cotton Formal Shirt,Apparel,Pune,3,0.00,2025-10-11
+TXN0120,Solid Wood Study Desk,Furniture,Chennai,1,14500.00,invalid-date
